@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Star Catcher — a tiny game built from one prompt</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #070716; overflow: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  h1 { color: #ffd94a; margin: 0 0 8px; font-size: 20px; letter-spacing: 2px; }
+  p { color: #9d9db8; margin: 0 0 12px; font-size: 14px; text-align: center; }
+  canvas { display: block; border-radius: 12px; box-shadow: 0 0 60px rgba(120, 90, 255, 0.35); touch-action: none; }
+  a { color: #ff8fb0; }
+</style>
+</head>
+<body>
+<h1>⭐ STAR CATCHER</h1>
+<p>Move with ← → or your mouse / finger. Catch stars, don't miss 3. 30 seconds!</p>
+<canvas id="game"></canvas>
+<p>Built by an AI agent from one prompt — <a href="https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800">make.fun bounty</a></p>
+<script src="game.js"></script>
+</body>
+</html>
